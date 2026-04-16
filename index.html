@@ -1,0 +1,22 @@
+<!DOCTYPE html>
+<html>
+<head>
+  <meta name="viewport" content="width=device-width, initial-scale=1.0"/>
+  <title>Tic Tac Toe</title>
+  <link rel="stylesheet" href="style.css"/>
+</head>
+<body>
+  <h1>❌ Tic Tac Toe ⭕</h1>
+
+  <div id="board"></div>
+
+  <button onclick="createGame()">Create Game</button>
+  <input id="gameIdInput" placeholder="Enter Game ID"/>
+  <button onclick="joinGame()">Join Game</button>
+
+  <p id="status"></p>
+
+  <script src="https://cdn.jsdelivr.net/npm/@microsoft/signalr@7.0.0/dist/browser/signalr.min.js"></script>
+  <script src="script.js"></script>
+</body>
+</html>
